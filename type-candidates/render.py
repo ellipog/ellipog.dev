@@ -227,7 +227,7 @@ def block(sh, d, x0, x1, y, theme, hero_size=52, fig_size=88, compact=False):
 
     # colophon
     sh.text(x, y2 + 28, 'ENGINEERED & MAINTAINED BY', mono_r(11, 600 if d.get('display_label') else 400), t['faint'], tracking=0.1)
-    sh.text(x + 500, y2 + 28, 'AAEN STUDIOS ' + DOT + ' AAENZ.NO', mono_r(11), t['faint'], tracking=0.1, fallback=FALLBACK)
+    sh.text(x + 500, y2 + 28, 'AAEN STUDIOS ' + DOT + ' AAEN.STUDIO', mono_r(11), t['faint'], tracking=0.1, fallback=FALLBACK)
     sh.rtext(x1 - pad, y2 + 28, 'ELLIPOG.DEV', mono_r(11), t['faint'], tracking=0.1)
     y2 += 44
     sh.hair(y2, x0, x1)

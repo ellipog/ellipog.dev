@@ -23,4 +23,4 @@ For mod developers: compile against the published artifact (see the releases pag
 - [Manual](https://ellipog.dev/docs/armature) · [Source](https://github.com/ellipog/armature) · [Issues](https://github.com/ellipog/armature/issues)
 
 [![Shockbyte Minecraft server hosting, 25 percent off with code STELLAR25 (affiliate link)](https://ellipog.dev/branding/shockbyte.png)](https://shockbyte.com/partner/stellar)
-[![Engineered by Aaen Studios: aaenz.no](https://ellipog.dev/branding/studio.png)](https://aaenz.no)
+[![Engineered by Aaen Studios: aaen.studio](https://ellipog.dev/branding/studio.png)](https://aaen.studio)

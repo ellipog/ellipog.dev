@@ -57,7 +57,7 @@ export const directions = [
     faces: 'Schibsted Grotesk + Commit Mono',
     css: `--font-sans: 'Schibsted', system-ui, sans-serif;
 --font-mono: 'Commit', ui-monospace, monospace;`,
-    why: `Commit Mono is designed to disappear -- it is the one mono here whose whole ambition is to not have a personality in code, which is what most mono text on this site actually is: ids, versions, paths, signposts rather than decoration. Schibsted Grotesk is a Norwegian newspaper grotesque (Schibsted is a Norwegian media house; the studio signing the colophon is aaenz.no) -- it gives the headline an edge in the cuts that a system stack cannot, without cosplaying as a display face.`,
+    why: `Commit Mono is designed to disappear -- it is the one mono here whose whole ambition is to not have a personality in code, which is what most mono text on this site actually is: ids, versions, paths, signposts rather than decoration. Schibsted Grotesk is a Norwegian newspaper grotesque (Schibsted is a Norwegian media house; the studio signing the colophon is aaen.studio) -- it gives the headline an edge in the cuts that a system stack cannot, without cosplaying as a display face.`,
     watch: `Commit Mono is very neutral, and the tracked uppercase label is the most repeated element on the site -- this direction makes it quieter, which may be too quiet. The arrow glyph needs the SVG swap (see the arrow note).`,
     licence: 'OFL 1.1 (both)',
     source: 'Google Fonts / @fontsource',

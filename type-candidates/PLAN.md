@@ -60,7 +60,7 @@ identifiers are mono" reads as one voice in two modes. Unfashionable on purpose.
 ### 02 · Schibsted Grotesk + Commit Mono — the neutral instrument
 Commit Mono's whole ambition is to disappear; that is what most mono text here actually is — ids,
 versions, paths, signposts. Schibsted Grotesk is a Norwegian newspaper grotesque (Schibsted is a
-Norwegian media house; the colophon is aaenz.no) with an edge in the cuts a system stack cannot offer.
+Norwegian media house; the colophon is aaen.studio) with an edge in the cuts a system stack cannot offer.
 *Watch:* it makes the site's most repeated element (the tracked uppercase label) quieter, and that may
 be too quiet.
 

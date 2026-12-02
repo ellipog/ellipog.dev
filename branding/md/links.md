@@ -52,7 +52,7 @@ Discord banner (directly above the Shockbyte banner):
 Studio banner (under the Shockbyte banner, closes the page):
 
 ```md
-[![Engineered by Aaen Studios: aaenz.no](https://ellipog.dev/branding/studio.png)](https://aaenz.no)
+[![Engineered by Aaen Studios: aaen.studio](https://ellipog.dev/branding/studio.png)](https://aaen.studio)
 ```
 
 ## Modrinth AI content disclosure

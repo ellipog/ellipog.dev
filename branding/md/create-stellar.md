@@ -15,4 +15,4 @@ Minecraft 1.21.1 · NeoForge · 6 GB RAM recommended · Server pack coming soon
 [Discord](https://discord.gg/uy9QFaQWR7) · [Source](https://github.com/Ellipog/create-stellar)
 
 [![Shockbyte Minecraft server hosting, 25 percent off with code STELLAR25 (affiliate link)](https://ellipog.dev/branding/shockbyte.png)](https://shockbyte.com/partner/stellar)
-[![Engineered by Aaen Studios: aaenz.no](https://ellipog.dev/branding/studio.png)](https://aaenz.no)
+[![Engineered by Aaen Studios: aaen.studio](https://ellipog.dev/branding/studio.png)](https://aaen.studio)

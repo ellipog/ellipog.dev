@@ -1383,7 +1383,7 @@ added: one address, one canonical. Recorded here so it is not "fixed" later.
 ## The colophon, and why it is not the footer coming back
 
 The last row on every page: the site's mark, `ENGINEERED & MAINTAINED BY Aaen Studios`, and the domain at
-the far end, all one link to `aaenz.no`. It lives in `manifest.json` under `studio` — `label`, `name` and
+the far end, all one link to `aaen.studio`. It lives in `manifest.json` under `studio` — `label`, `name` and
 `url`, with the domain shown on the page **derived from the URL** so the two cannot disagree — and
 `components/colophon.tsx` renders it.
 

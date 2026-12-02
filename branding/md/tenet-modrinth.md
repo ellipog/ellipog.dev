@@ -41,4 +41,4 @@ Underneath, it is all JSON: `config/tenet/quests/`, one folder per group, one fi
 - [Manual](https://ellipog.dev/docs/tenet) · [Source](https://github.com/ellipog/tenet) · [Issues](https://github.com/ellipog/tenet/issues)
 
 [![Shockbyte Minecraft server hosting, 25 percent off with code STELLAR25 (affiliate link)](https://ellipog.dev/branding/shockbyte.png)](https://shockbyte.com/partner/stellar)
-[![Engineered by Aaen Studios: aaenz.no](https://ellipog.dev/branding/studio.png)](https://aaenz.no)
+[![Engineered by Aaen Studios: aaen.studio](https://ellipog.dev/branding/studio.png)](https://aaen.studio)
